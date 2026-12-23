@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seasons on Water</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.4.0/lib/p5.min.js"></script>
+  <script defer src="winter.js"></script>
+  <script defer src="summer.js"></script>
+  <script defer src="spring.js"></script>
+  <script defer src="autumn.js"></script>
+  <script defer src="falling.js"></script>
+  <script defer src="controls.js"></script>
+  <script defer src="sketch.js"></script>
+  <script defer src="background.js"></script>
+</head>
+<body>
+  <main>
+    <header class="toolbar">
+      <div class="season-control">
+        <label for="season">Season</label>
+        <select id="season">
+          <option>Spring</option>
+          <option selected>Summer</option>
+          <option>Autumn</option>
+          <option>Winter</option>
+        </select>
+      </div>
+      <div class="actions">
+        <button id="arrange" type="button" aria-pressed="false">Arrange</button>
+        <button id="reset" type="button">Clear</button>
+        <button id="camera" class="camera-button" type="button" aria-label="Preview postcard" title="Preview postcard"><span class="camera-icon" aria-hidden="true"></span></button>
+      </div>
+    </header>
+    <section id="postcard" aria-label="Interactive seasonal postcard"></section>
+    <p id="hint" aria-live="polite">Move across the water to grow lotus flowers and leaves.</p>
+  </main>
+  <dialog id="preview" aria-label="Postcard preview">
+    <div class="preview-controls">
+      <button id="save" type="button">Save PNG</button>
+      <button id="close" type="button" aria-label="Close preview">× Close</button>
+    </div>
+    <img id="snapshot" alt="Your seasonal postcard">
+  </dialog>
+</body>
+</html>
