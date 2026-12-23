@@ -119,7 +119,7 @@ function cancelClick() {
   pendingClick = null;
 }
 
-// ------------ Camera preview ------------
+// --------- Camera preview ----------
 let snapshotUrl = '';
 let snapshotName = '';
 function previewPostcard() {
